@@ -1,0 +1,13 @@
+{
+  "name": "python-snippets",
+  "contributes": {
+    "snippets": [
+      {
+        "language": [
+          "python"
+        ],
+        "path": "./python.json"
+      }
+    ]
+  }
+}

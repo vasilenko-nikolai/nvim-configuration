@@ -1,0 +1,11 @@
+# OS metadata
+.DS_Store
+._*
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Neovim runtime log
+nvim.log
